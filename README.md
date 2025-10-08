@@ -1,7 +1,7 @@
 # 🔗 Pointer Counter App
 
-A simple and interactive **Flutter application** that counts pointer interactions (like taps, drags, and other gestures) on the screen.  
-This project demonstrates the basics of **state management**, **gesture detection**, and **Flutter UI updates** in real time.
+Developed a **Pointer Counter App** using **Flutter** and **Cubit** state management.  
+This project implements a **clean and reactive architecture** to handle state changes efficiently, ensuring a **simple yet scalable structure** — perfect for learning, practicing, and demonstrating **Cubit’s capabilities** in Flutter applications.
 
 ---
 
@@ -20,3 +20,7 @@ This project demonstrates the basics of **state management**, **gesture detectio
 - **Framework:** Flutter  
 - **Language:** Dart  
 - **IDE:** VS Code / Android Studio  
+
+## 👩‍💻 Developer
+
+Donia Magdy | Flutter Developer
