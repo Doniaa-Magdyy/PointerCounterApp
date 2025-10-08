@@ -20,6 +20,4 @@ This project implements a **clean and reactive architecture** to handle state ch
 - **Language:** Dart  
 - **IDE:** VS Code / Android Studio  
 
-## 👩‍💻 Developer
 
-Donia Magdy | Flutter Developer
