@@ -20,13 +20,15 @@ This project implements a **clean and reactive architecture** to handle state ch
 - **Language:** Dart  
 - **IDE:** VS Code / Android Studio  
 
+
 ## ⚙️ Installation & Setup
 
 Follow these steps to run the project locally on your machine:
 
 ### 1️⃣ Clone the repository
-
+```bash
 git clone https://github.com/Doniaa-Magdyy/PointerCounterApp.git
+
 
 
 
