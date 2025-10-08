@@ -1,4 +1,4 @@
-# pointercounterapp
+# PointerCounterapp
 
 A new Flutter project.
 
