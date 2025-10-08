@@ -1,4 +1,4 @@
-# 🖱️ Pointer Counter App
+# 🔗 Pointer Counter App
 
 A simple and interactive **Flutter application** that counts pointer interactions (like taps, drags, and other gestures) on the screen.  
 This project demonstrates the basics of **state management**, **gesture detection**, and **Flutter UI updates** in real time.
