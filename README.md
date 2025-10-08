@@ -3,7 +3,7 @@
 Developed a **Pointer Counter App** using **Flutter** and **Cubit** state management.  
 This project implements a **clean and reactive architecture** to handle state changes efficiently, ensuring a **simple yet scalable structure** — perfect for learning, practicing, and demonstrating **Cubit’s capabilities** in Flutter applications.
 
----
+
 
 ## 🚀 Features
 
@@ -13,7 +13,6 @@ This project implements a **clean and reactive architecture** to handle state ch
 - 🎨 Clean and minimal UI  
 - 💡 Great for beginners learning Flutter gestures and state management  
 
----
 
 ## 🧰 Tech Stack
 
