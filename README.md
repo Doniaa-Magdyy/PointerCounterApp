@@ -1,16 +1,22 @@
-# PointerCounterapp
+# 🖱️ Pointer Counter App
 
-A new Flutter project.
+A simple and interactive **Flutter application** that counts pointer interactions (like taps, drags, and other gestures) on the screen.  
+This project demonstrates the basics of **state management**, **gesture detection**, and **Flutter UI updates** in real time.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📲 Detects pointer (touch) events on the screen  
+- 🔢 Displays a live counter of pointer interactions  
+- ⚡ Real-time updates using Flutter’s stateful widgets  
+- 🎨 Clean and minimal UI  
+- 💡 Great for beginners learning Flutter gestures and state management  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🧰 Tech Stack
+
+- **Framework:** Flutter  
+- **Language:** Dart  
+- **IDE:** VS Code / Android Studio  
